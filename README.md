@@ -17,6 +17,8 @@
 
 MX Caching is the shared .NET package foundation for caching in the MX ecosystem. The solution targets .NET 10 and .NET 11, uses Central Package Management, and is versioned with Nerdbank.GitVersioning. It contains package boundaries for abstractions, core composition, Azure Table Storage integration, and consumer-facing testing helpers. This Phase 0 repository is intentionally a scaffold; caching behavior is introduced in later work packages.
 
+**Breaking change:** .NET 9 is no longer supported. The 0.2 release line targets .NET 10 and .NET 11; version 0.1.43 also contains this breaking change. Applications targeting .NET 9 must review their dependency versions and compatibility before upgrading.
+
 ## NuGet Packages
 
 | Package                                                                             | Latest                                                                                                                          | Description                                         |
