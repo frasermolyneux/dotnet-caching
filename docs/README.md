@@ -11,7 +11,7 @@
 * `MX.Caching.Tests` contains unit tests.
 * `MX.Caching.IntegrationTests` contains Azure Table Storage integration tests.
 
-All projects target .NET 9 and .NET 10. Package versions are centrally managed in `Directory.Packages.props`, while `version.json` is the Nerdbank.GitVersioning source for releases.
+All projects target .NET 10 and .NET 11. The .NET 11 SDK and both runtimes are required for local validation. Package versions are centrally managed in `Directory.Packages.props`, while `version.json` is the Nerdbank.GitVersioning source for releases.
 
 ## Source-bound Sonar analysis
 
