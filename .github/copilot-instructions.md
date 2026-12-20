@@ -4,7 +4,7 @@ This repository publishes the MX caching package family: public abstractions, co
 
 ## Runtime and layout
 
-- SDK: `10.0.301` from `global.json`; projects inherit `net9.0;net10.0` from `Directory.Build.props`.
+- SDK: `11.0.101` from `global.json`; projects inherit `net10.0;net11.0` from `Directory.Build.props`.
 - Solution: `src/MX.Caching.slnx`.
 - Packable projects: `MX.Caching.Abstractions`, `MX.Caching`, `MX.Caching.TableStorage`, and `MX.Caching.Testing`.
 - Unit tests: `MX.Caching.Tests`; Azurite-backed tests: `MX.Caching.IntegrationTests`.
