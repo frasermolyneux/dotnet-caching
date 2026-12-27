@@ -22,7 +22,7 @@ jobs:
       test_report: ${{ steps.shared-tests-1.outputs.test-report }}
     steps:
       - id: shared-tests-1
-        uses: frasermolyneux/actions/dotnet-ci@a6e30cdad5013f520dfbef81d10c3bdf737aa47e # dotnet-ci/v2.2.0
+        uses: frasermolyneux/actions/dotnet-ci@2e47693dc3cf8a5d79b9d2bd699d64ac328a12f5 # dotnet-ci/v4.0.0
         with:
           test-reporting: "true"
           src-folder: src

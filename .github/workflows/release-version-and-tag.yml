@@ -82,7 +82,7 @@ jobs:
     env:
       BUILD_VERSION_OVERRIDE: ${{ needs.calculate-version.outputs.nuget_version }}
     steps:
-      - uses: frasermolyneux/actions/dotnet-ci@a6e30cdad5013f520dfbef81d10c3bdf737aa47e # dotnet-ci/v2.2.0
+      - uses: frasermolyneux/actions/dotnet-ci@2e47693dc3cf8a5d79b9d2bd699d64ac328a12f5 # dotnet-ci/v4.0.0
         with:
           test-reporting: "true"
           dotnet-version: |
